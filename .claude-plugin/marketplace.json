@@ -1,0 +1,23 @@
+{
+  "name": "claude-code-ralph-skills",
+  "owner": {
+    "name": "hotwa",
+    "email": "hotwa@github.com"
+  },
+  "metadata": {
+    "description": "Claude Code skills for initializing and managing Ralph autonomous development projects",
+    "version": "1.0.0",
+    "categories": ["development", "automation", "project-management"]
+  },
+  "plugins": [
+    {
+      "name": "ralph-skills",
+      "description": "Collection of Ralph project management skills including project initialization",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ralph-project-initiator"
+      ]
+    }
+  ]
+}
